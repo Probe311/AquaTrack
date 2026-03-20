@@ -1,0 +1,5 @@
+{
+  "name": "AquaTrack AI",
+  "description": "Application de suivi des paramètres d'eau d'aquarium avec analyse intelligente par IA et visualisations graphiques.",
+  "requestFramePermissions": []
+}
